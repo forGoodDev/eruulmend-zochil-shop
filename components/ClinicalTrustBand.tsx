@@ -37,7 +37,7 @@ export function ClinicalTrustBand() {
           >
             <div>
               <span className="eyebrow">Хүргэлтийн стандарт &amp; eBarimt</span>
-              <h2 id="delivery-heading" className="section-title" style={{ fontSize: "1.9rem" }}>
+              <h2 id="delivery-heading" className="section-title" style={{ fontSize: "1.45rem" }}>
                 Улаанбаатар ба Орон нутгийн хүргэлт
               </h2>
             </div>
@@ -64,11 +64,14 @@ export function ClinicalTrustBand() {
             </div>
 
             <div style={{ display: "flex", flexWrap: "wrap", gap: "0.45rem" }}>
-              {ZONES.map((z) => (
-                <span key={z} className="tag-pill clinical">
-                  <MapPin size={11} style={{ marginRight: "4px" }} /> {z}
-                </span>
-              ))}
+              {ZONES.map((z, idx) => {
+                const cls = idx % 4 === 0 ? "clinical" : idx % 4 === 1 ? "mint" : idx % 4 === 2 ? "amber" : "sale";
+                return (
+                  <span key={z} className={`tag-pill ${cls}`}>
+                    <MapPin size={11} style={{ marginRight: "4px" }} /> {z}
+                  </span>
+                );
+              })}
             </div>
           </div>
 
@@ -89,7 +92,7 @@ export function ClinicalTrustBand() {
               <span className="eyebrow" style={{ color: "var(--accent-ice)" }}>
                 Eruulmend Health Club
               </span>
-              <h3 className="section-title" style={{ fontSize: "1.9rem" }}>
+              <h3 className="section-title" style={{ fontSize: "1.45rem" }}>
                 Шинэ нийлүүлэлт ба 5% онооны клубт нэгдэх
               </h3>
               <p style={{ margin: "0.7rem 0 0", fontSize: "0.9rem", color: "var(--ink-light-muted)" }}>

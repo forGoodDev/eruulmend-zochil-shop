@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Space_Grotesk } from "next/font/google";
+import { Manrope } from "next/font/google";
 import type { ReactNode } from "react";
 import { StoreProvider } from "@/context/StoreContext";
 import { ScrollBar } from "@/components/ScrollBar";
@@ -12,16 +12,16 @@ import { ClinicalAdvisor } from "@/components/ClinicalAdvisor";
 import { STORE } from "@/lib/store";
 import "./globals.css";
 
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
-  variable: "--font-space",
+const manrope = Manrope({
+  subsets: ["latin", "cyrillic"],
+  weight: ["500", "600", "700", "800"],
+  variable: "--font-manrope",
   display: "swap",
 });
 
 export const metadata: Metadata = {
   title: {
-    default: `${STORE.name} — Perspirex Mongolia & Clinical Health Store`,
+    default: `${STORE.name} — Perspirex Mongolia & Эрүүл мэндийн дэлгүүр`,
     template: `%s | ${STORE.name}`,
   },
   description: `${STORE.taglineMn} Утас: ${STORE.phone}.`,
@@ -47,7 +47,7 @@ const THEME_INIT = `
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="mn" className={spaceGrotesk.variable} suppressHydrationWarning>
+    <html lang="mn" className={manrope.variable} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT }} />
       </head>

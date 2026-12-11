@@ -86,17 +86,18 @@ export function PerspirexMatcher() {
                 </strong>
                 <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "0.55rem" }}>
                   {[
-                    { id: "sensitive" as const, label: "Эмзэг арьс" },
-                    { id: "moderate" as const, label: "Дунд зэрэг" },
-                    { id: "strong" as const, label: "Хүчтэй хөлрөлт" },
+                    { id: "sensitive" as const, label: "Эмзэг арьс", dot: "#4dda9b" },
+                    { id: "moderate" as const, label: "Дунд зэрэг", dot: "#38c2ff" },
+                    { id: "strong" as const, label: "Хүчтэй хөлрөлт", dot: "#ff7286" },
                   ].map((opt) => (
                     <button
                       key={opt.id}
                       type="button"
                       onClick={() => setStrength(opt.id)}
                       className={strength === opt.id ? "btn btn-cryo" : "btn btn-glass-light"}
-                      style={{ padding: "0.55rem 0.7rem", fontSize: "0.72rem" }}
+                      style={{ padding: "0.5rem 0.65rem", fontSize: "0.74rem" }}
                     >
+                      <span style={{ width: "8px", height: "8px", borderRadius: "50%", background: opt.dot }} />
                       {opt.label}
                     </button>
                   ))}
@@ -132,10 +133,10 @@ export function PerspirexMatcher() {
                     <span style={{ display: "inline-flex", alignItems: "center", gap: "0.35rem", fontSize: "0.7rem", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.14em", color: "var(--accent-ice)" }}>
                       <Droplets size={13} /> Танд санал болгох загвар
                     </span>
-                    <h3 className="display-font" style={{ fontSize: "1.45rem", margin: "0.3rem 0 0.4rem" }}>
+                    <h3 className="display-font" style={{ fontSize: "1.18rem", margin: "0.25rem 0 0.35rem" }}>
                       {product.name}
                     </h3>
-                    <strong style={{ fontSize: "1.35rem", color: "var(--accent-ice)" }}>
+                    <strong style={{ fontSize: "1.2rem", color: "var(--accent-ice)" }}>
                       {formatMnt(getEffectivePrice(product.price, product.salePrice))}
                     </strong>
                     <div style={{ fontSize: "0.78rem", color: product.inStock ? "#70dfa9" : "#ff7e8d", fontWeight: 700, marginTop: "0.2rem" }}>
