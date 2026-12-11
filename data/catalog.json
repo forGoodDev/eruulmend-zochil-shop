@@ -1,0 +1,1392 @@
+{
+  "importedAt": "2026-12-11T08:03:37.070Z",
+  "source": "https://eruulmend.zochil.shop",
+  "shop": {
+    "id": 26961,
+    "name": "Eruulmend",
+    "logo": "https://cdn.zochil.shop/5729531f-c95e-4188-9499-e2e146f8dc0b.jpg",
+    "description": "Эрүүл мэнд, гоо сайхны бүтээгдэхүүн",
+    "phone": "72007208",
+    "email": "marketing.doctortun@gmail.com",
+    "facebookUrl": "https://www.facebook.com/perspirexmongolia",
+    "instagramUrl": "https://www.instagram.com/perspirexmongolia/",
+    "deliveryRule": "90,000₮-өөс дээш захиалга хүргэлт үнэгүй. 90,000₮-өөс доош бол хүргэлтийн төлбөр 6,500₮\nТаны өгсөн захиалга төлбөр төлж баталгаажсан бол дараа өдөртөө багтаж хүргэгдэнэ. Улаанбаатар хот дотор 24-48 цаг дотор хүргэнэ. \nХүргэлтийн бүс: Нисэх, Орбит, 7 буудал, Шар хад хүртэл хүргэлт хийнэ. Түүнээс цааш хүргэлт хийхгүй. \nОрон нутгийн унаанд тавьж өгнө. \nХүргэлт 24-48 цаг.\nХүргэлт хэдэн цагт очихыг хэлэх боломжгүй байдаг. \nДансаар шилжүүлсэн төлбөрийг нэгдсэн журмаар хянаж баталгаажуулдаг тул төлбөр нь шилжээд орсон бол захиалга нь хүргэгдэнэ. \nХүргэлттэй холбоотой яаралтай асуух зүйл байвал 95099628 дугаарт холбогдоорой.",
+    "paymentRule": "Төлбөрөө 100% төлсний дараа таны захиалга баталгаажих ба 24-48 цаг дотор хүргэгдэнэ. Дансаар шилжүүлсэн бол захиалгын төлөв өөрчлөгдөхгүй. Нэгдсэн журмаар өглөө 11.30 с өмнө шалгаад хүргэлтэд гаргадаг тул төлбөрөө шилжүүдсэн л бол асуудалгүй. Бараагаа хүлээн авсны дараа email хаягруу нь Ebarimt-ыг нь явуулна."
+  },
+  "stats": {
+    "totalProducts": 44,
+    "inStockProducts": 40,
+    "outOfStockProducts": 4,
+    "totalStockUnits": 484,
+    "onSaleProducts": 8,
+    "brandCount": 9,
+    "categoryCount": 8
+  },
+  "categories": [
+    {
+      "id": 220593,
+      "name": "Шархны мангас",
+      "slug": "cat-220593",
+      "image": "https://cdn.zochil.shop/1dd5f4b5-8c1a-476a-a9bc-1e1c16078a65_t500.jpg",
+      "count": 19
+    },
+    {
+      "id": 285507,
+      "name": "Цусан дахь глюкоз хэмжигч цогц шийдэл",
+      "slug": "cat-285507",
+      "image": "https://cdn.zochil.shop/7971ad29-b059-441f-a6c1-6961ed00cd44_t500.png",
+      "count": 7
+    },
+    {
+      "id": 220591,
+      "name": "Хөлсний мангас",
+      "slug": "cat-220591",
+      "image": "https://cdn.zochil.shop/2486213c-c6fe-4352-97db-16a73057dcc0_t500.png",
+      "count": 4
+    },
+    {
+      "id": 220702,
+      "name": "Арьс арчилгаа",
+      "slug": "cat-220702",
+      "image": "https://cdn.zochil.shop/8672118a-01fa-4bff-a73c-3941a49a94e8_t500.jpg",
+      "count": 9
+    },
+    {
+      "id": 220595,
+      "name": "Амны хөндийн арчилгаа",
+      "slug": "cat-220595",
+      "image": "https://cdn.zochil.shop/0838caa7-78ad-4450-ac90-dd42e23de44d_t500.jpg",
+      "count": 2
+    },
+    {
+      "id": 277623,
+      "name": "Ном",
+      "slug": "cat-277623",
+      "image": null,
+      "count": 2
+    },
+    {
+      "id": 220819,
+      "name": "Хоол амтлагч",
+      "slug": "cat-220819",
+      "image": "https://cdn.zochil.shop/fe878196-9294-4bdc-94e8-0c29df4602d0_t500.jpg",
+      "count": 2
+    },
+    {
+      "id": 222197,
+      "name": "Цэх суулгагч",
+      "slug": "cat-222197",
+      "image": "https://cdn.zochil.shop/05c3dd0c-50fc-4e1d-9e68-7e4c7cc24d1b_t500.jpg",
+      "count": 3
+    }
+  ],
+  "brands": [
+    {
+      "name": "Eruulmend",
+      "slug": "eruulmend",
+      "count": 11
+    },
+    {
+      "name": "Healfast",
+      "slug": "healfast",
+      "count": 7
+    },
+    {
+      "name": "Ascensia",
+      "slug": "ascensia",
+      "count": 5
+    },
+    {
+      "name": "Erbagil",
+      "slug": "erbagil",
+      "count": 5
+    },
+    {
+      "name": "Molien",
+      "slug": "molien",
+      "count": 5
+    },
+    {
+      "name": "Perspirex",
+      "slug": "perspirex",
+      "count": 4
+    },
+    {
+      "name": "Curble chair",
+      "slug": "curble-chair",
+      "count": 3
+    },
+    {
+      "name": "Carmencita",
+      "slug": "carmencita",
+      "count": 2
+    },
+    {
+      "name": "Fuji Mizuha",
+      "slug": "fuji-mizuha",
+      "count": 2
+    }
+  ],
+  "products": [
+    {
+      "id": 585124,
+      "slug": "585124-хөлс-дарагч-perspirex-strong",
+      "name": "Хөлс дарагч Perspirex Strong",
+      "sku": "5701943010402",
+      "brand": "Perspirex",
+      "price": 45000,
+      "salePrice": null,
+      "stock": 27,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 220591,
+      "categoryName": "Хөлсний мангас",
+      "categoryIds": [
+        220591
+      ],
+      "shortDescription": "Хэт их хөлөрдөг хүмүүст зориулсан хамгийн хүчирхэг хөлс ба эвгүй үнэр дарагч",
+      "images": [
+        "https://cdn.zochil.shop/fb789549-b808-4531-8cdd-429841475a72.png",
+        "https://cdn.zochil.shop/00844eb1-87a4-4dd6-bc4b-bef9a9e906a2.png"
+      ],
+      "options": [],
+      "featured": true,
+      "bestseller": true,
+      "createdAt": "2025-01-08T07:21:28.611Z"
+    },
+    {
+      "id": 585121,
+      "slug": "585121-хөлс-дарагч-perspirex-comfort",
+      "name": "Хөлс дарагч Perspirex Comfort",
+      "sku": "5701943100042",
+      "brand": "Perspirex",
+      "price": 45000,
+      "salePrice": null,
+      "stock": 14,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 220591,
+      "categoryName": "Хөлсний мангас",
+      "categoryIds": [
+        220591
+      ],
+      "shortDescription": "Спиртны харшилтай, эмзэг арьстай хүнд зориулсан хөлс дарагч",
+      "images": [
+        "https://cdn.zochil.shop/6dd354e7-11db-42e1-86f0-8192868777f6.jpg",
+        "https://cdn.zochil.shop/672dbf3f-f9ef-4cfa-b2d8-d624a1b55fbb.jpg",
+        "https://cdn.zochil.shop/15b0a5b1-f8f5-4ed6-9f41-9d6f9c01f816.jpg"
+      ],
+      "options": [],
+      "featured": true,
+      "bestseller": true,
+      "createdAt": "2025-01-08T07:18:16.798Z"
+    },
+    {
+      "id": 585117,
+      "slug": "585117-хөлс-дарагч-perspirex-original",
+      "name": "Хөлс дарагч Perspirex Original",
+      "sku": "5701943011430",
+      "brand": "Perspirex",
+      "price": 45000,
+      "salePrice": null,
+      "stock": 29,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 220591,
+      "categoryName": "Хөлсний мангас",
+      "categoryIds": [
+        220591
+      ],
+      "shortDescription": "Энгийн арьстай, их хөлөрдөг хүнд зориулсан хөлс, эвгүй үнэр дарагч",
+      "images": [
+        "https://cdn.zochil.shop/6f5460cc-acda-4c52-ab9c-ee41a5f617fb.jpg",
+        "https://cdn.zochil.shop/3332c6c1-ddcb-4624-83bd-b07f9ce6f2b1.jpg"
+      ],
+      "options": [],
+      "featured": true,
+      "bestseller": true,
+      "createdAt": "2025-01-08T07:13:46.566Z"
+    },
+    {
+      "id": 921162,
+      "slug": "921162-heat-it-шавьжинд-хатгуулсан-үеийн-загатнааг-намдаагч",
+      "name": "Heat It Шавьжинд хатгуулсан үеийн загатнааг намдаагч",
+      "sku": "EM-921162",
+      "brand": "Eruulmend",
+      "price": 105000,
+      "salePrice": null,
+      "stock": 17,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 220593,
+      "categoryName": "Шархны мангас",
+      "categoryIds": [
+        220593
+      ],
+      "shortDescription": "Шумуул, зөгий, хэдгэнэ, хөх түрүү зэрэг шавжинд хатгуулсан хэсгийн загатнааг хоромхон зуур арилгах бяцхан төхөөрөмж. Гэр бүлийн бүх гишүүд хэрэглэх боломжтой ба зай ашиглаж цэнэглэх шаардлага байхгүй тул эдэлгээ удаан.",
+      "images": [
+        "https://cdn.zochil.shop/4aab289b-b07d-4684-948f-11fe47f70011.png",
+        "https://cdn.zochil.shop/fa20b4f1-d4c7-4e18-8561-ea938a776a0e.png",
+        "https://cdn.zochil.shop/14f3955a-f1db-44b6-9321-0c16de936a65.png",
+        "https://cdn.zochil.shop/d6878f54-53cb-4f2f-8bfd-577aa8126cb4.png",
+        "https://cdn.zochil.shop/184963df-10dd-4e43-a2e4-a88f3decab85.png",
+        "https://cdn.zochil.shop/6327078a-228c-4546-ac58-52b608901dac.png"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": false,
+      "createdAt": "2026-07-29T09:21:10.223Z"
+    },
+    {
+      "id": 902108,
+      "slug": "902108-nutri-gi-амин-чухал-шим-тэжээлийг-нөхөх-нэмэлт-тэжээл",
+      "name": "Nutri Gi Амин чухал шим тэжээлийг нөхөх нэмэлт тэжээл",
+      "sku": "EM-902108",
+      "brand": "Eruulmend",
+      "price": 90000,
+      "salePrice": null,
+      "stock": 9,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 220593,
+      "categoryName": "Шархны мангас",
+      "categoryIds": [
+        220593
+      ],
+      "shortDescription": "Хоол боловсруулах замын мэс засалд орсны дараа шим тэжээл нөхөх зорилгоор хэрэглэнэ\nХоол сойж байгаа үед шим тэжээлийн дутагдалд орохоос сэргийлнэ\nОземпик, монжаро хэрэглэж байгаа үед нэмэлтээр хэрэглэхэд тохиромжтой \nЛактозгүй, глютенгүй, харшил төрүүлэгчгүй",
+      "images": [
+        "https://cdn.zochil.shop/c19c55f9-e409-45f4-8027-1a83a884bf56.webp",
+        "https://cdn.zochil.shop/5b197eba-e0a4-4dcf-8c15-197ce4b6bb38.webp",
+        "https://cdn.zochil.shop/e977c25e-547f-43b0-a0b2-ff803debdbf3.webp"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": false,
+      "createdAt": "2026-06-19T04:19:41.301Z"
+    },
+    {
+      "id": 798936,
+      "slug": "798936-instara-21-хоногтой-сахар-тогтмол-хэмжигч",
+      "name": "Instara 21 хоногтой сахар тогтмол хэмжигч",
+      "sku": "EM-798936",
+      "brand": "Eruulmend",
+      "price": 185000,
+      "salePrice": null,
+      "stock": 35,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 285507,
+      "categoryName": "Цусан дахь глюкоз хэмжигч цогц шийдэл",
+      "categoryIds": [
+        285507
+      ],
+      "shortDescription": "Дэлхийн хамгийн анхны 21 хоногтой сахарт тогтмол хэмжигч\nХамгийн хурдан хугацаанд буюу нааснаас ердөө 15 минутад бэлэн болно\nЕвропын орнуудад хүлээн зөвшөөрөгдсөн\nОлон улсын ISO гэрчилгээтэй\n5 минут тутамд буюу өдөрт 288 удаа 21 хоногийн турш тогтмол хэмжинэ\nМонгол хэлтэй аппликейшнтэй",
+      "images": [
+        "https://cdn.zochil.shop/b1da916a-29f8-4618-8d1d-270d22e25f55.png",
+        "https://cdn.zochil.shop/b7a64e3e-7ea6-480b-a69f-7a4c00bf6335.png",
+        "https://cdn.zochil.shop/78916924-2c16-4aa3-aad8-687e5e32a6ec.png",
+        "https://cdn.zochil.shop/3b4fb6c1-871a-4513-85b0-360623650a96.png",
+        "https://cdn.zochil.shop/1aa75479-20ef-462a-9e11-32b7d9cff9f7.png",
+        "https://cdn.zochil.shop/27b95b91-c2b3-452e-a0f8-45c4277122d1.png"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": true,
+      "createdAt": "2026-02-12T02:13:23.682Z"
+    },
+    {
+      "id": 748719,
+      "slug": "748719-чамархайн-яс-өрөмдөх-мэс-заслын-аргачлал",
+      "name": "Чамархайн яс өрөмдөх мэс заслын аргачлал",
+      "sku": "EM-748719",
+      "brand": "Eruulmend",
+      "price": 140000,
+      "salePrice": null,
+      "stock": 30,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 277623,
+      "categoryName": "Ном",
+      "categoryIds": [
+        277623
+      ],
+      "shortDescription": "Temporal Bone Surgical Dissection Manual\nЗохиогч: Ralph A Nelson, M.D\nОрчуулсан: А. Өлзийбаяр, АУ-ы доктор, клиникийн профессор, тэргүүлэх зэргийн эмч",
+      "images": [
+        "https://cdn.zochil.shop/a49a093d-05c8-4bd2-9259-0ea2193b2b94.jpg",
+        "https://cdn.zochil.shop/51161d73-8631-4577-826b-cad5793ecb91.png",
+        "https://cdn.zochil.shop/983111c9-185f-419d-80fe-f646f9756d37.png"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": false,
+      "createdAt": "2025-11-19T05:01:36.832Z"
+    },
+    {
+      "id": 695932,
+      "slug": "695932-сахарын-багц-healfast",
+      "name": "Сахарын багц+Healfast",
+      "sku": "EM-695932",
+      "brand": "Ascensia",
+      "price": 320500,
+      "salePrice": 263000,
+      "stock": 10,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 285507,
+      "categoryName": "Цусан дахь глюкоз хэмжигч цогц шийдэл",
+      "categoryIds": [
+        285507
+      ],
+      "shortDescription": "Сахарын гаралтай шархны эдгэрэлтийг дэмжих Healfast+ Сахарын аппарат, тест, зүүтэй багц",
+      "images": [
+        "https://cdn.zochil.shop/94a66f5a-1510-4070-9d80-375e1e0bb7d2.png"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": false,
+      "createdAt": "2025-08-08T09:00:28.437Z"
+    },
+    {
+      "id": 690393,
+      "slug": "690393-contour-plus-сахарын-тестийн-тууз-50-ширхэг",
+      "name": "CONTOUR®PLUS сахарын тестийн тууз 50 ширхэг",
+      "sku": "EM-690393",
+      "brand": "Ascensia",
+      "price": 42500,
+      "salePrice": 21250,
+      "stock": 3,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 285507,
+      "categoryName": "Цусан дахь глюкоз хэмжигч цогц шийдэл",
+      "categoryIds": [
+        285507
+      ],
+      "shortDescription": "Швейцар улсын 80 жилийн түүхтэй CONTOUR®PLUS сахарын аппаратны тестийн тууз. Тестийг 30 секундын дотор дахин ашиглах боломжтой тул олон дахин хатгах шаардлагагүй. 50 ширхэгтэй.\n4 хайрцаг тест авбал Contour plus сахарын аппарат үнэгүй дагалдана",
+      "images": [
+        "https://cdn.zochil.shop/c9cf5823-a9d2-4fd4-8a71-84f9a476c37f.png",
+        "https://cdn.zochil.shop/2deb6e92-783d-4b96-866a-5a7db9d742ea.webp"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": true,
+      "createdAt": "2025-07-29T08:16:31.437Z"
+    },
+    {
+      "id": 690387,
+      "slug": "690387-microlet-next-зүү-100-ширхэг",
+      "name": "MICROLET®NEXT зүү 100 ширхэг",
+      "sku": "EM-690387",
+      "brand": "Ascensia",
+      "price": 15000,
+      "salePrice": null,
+      "stock": 23,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 285507,
+      "categoryName": "Цусан дахь глюкоз хэмжигч цогц шийдэл",
+      "categoryIds": [
+        285507
+      ],
+      "shortDescription": "Швейцар улсын 80 жилийн түүхтэй CONTOUR®PLUS сахарын аппаратны зүү 100 ширхэг",
+      "images": [
+        "https://cdn.zochil.shop/70fbacc2-73e8-4b0f-b00e-c6fec4bc210b.png",
+        "https://cdn.zochil.shop/e8bca549-c503-483f-af2f-b8116455879e.png",
+        "https://cdn.zochil.shop/1693f2c4-8333-4f2c-b5bb-0304bd5df290.png"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": false,
+      "createdAt": "2025-07-29T08:07:26.918Z"
+    },
+    {
+      "id": 690368,
+      "slug": "690368-contour-plus-сахар-хэмжигч-аппарат",
+      "name": "CONTOUR PLUS® сахар хэмжигч аппарат",
+      "sku": "EM-690368",
+      "brand": "Ascensia",
+      "price": 100000,
+      "salePrice": null,
+      "stock": 30,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 285507,
+      "categoryName": "Цусан дахь глюкоз хэмжигч цогц шийдэл",
+      "categoryIds": [
+        285507
+      ],
+      "shortDescription": "Швейцар улсын 80 жилийн түүхтэй CONTOUR®PLUS сахарын аппарат нь өндөр нарийвчлалтай заахаас гадна хайрцагнаас нь гаргаад тохиргоо хийхгүй шууд ашиглах боломжтой. Тестийг 30 секундын дотор дахин ашиглах боломжтой тул олон дахин хатгах шаардлагагүй.",
+      "images": [
+        "https://cdn.zochil.shop/0957dec5-5895-443b-a79a-a8fcb37b2c9d.webp",
+        "https://cdn.zochil.shop/f9dbb859-5bc0-4ecf-b792-024ad3c23663.png",
+        "https://cdn.zochil.shop/b6eae3a7-dae8-46c2-816a-968cdc0550dd.png",
+        "https://cdn.zochil.shop/6c794b00-77d1-48a2-a8ff-40fdd1164b69.jpg",
+        "https://cdn.zochil.shop/d7ff1b4c-0b72-4086-b154-5111de548ac3.png",
+        "https://cdn.zochil.shop/e2fc422d-0dcb-4262-ab9f-b98b4bd93a67.png"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": false,
+      "createdAt": "2025-07-29T07:51:53.481Z"
+    },
+    {
+      "id": 690358,
+      "slug": "690358-contour-plus-сахар-хэмжигч-аппарат-зүү-тестертэй-багц",
+      "name": "CONTOUR PLUS® сахар хэмжигч аппарат, зүү, тестертэй багц",
+      "sku": "EM-690358",
+      "brand": "Ascensia",
+      "price": 152500,
+      "salePrice": 95000,
+      "stock": 29,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 285507,
+      "categoryName": "Цусан дахь глюкоз хэмжигч цогц шийдэл",
+      "categoryIds": [
+        285507
+      ],
+      "shortDescription": "Швейцар улсын 80 жилийн түүхтэй CONTOUR®PLUS сахарын аппарат нь өндөр нарийвчлалтай заахаас гадна хайрцагнаас нь гаргаад тохиргоо хийхгүй шууд ашиглах боломжтой. Тестийг 30 секундын дотор дахин ашиглах боломжтой тул олон дахин хатгах шаардлагагүй.",
+      "images": [
+        "https://cdn.zochil.shop/cad45037-99dd-47e4-877a-e592de9deb1a.png",
+        "https://cdn.zochil.shop/d9b00c5e-26e0-46a6-abe8-7118e68586d0.png",
+        "https://cdn.zochil.shop/2601d477-9e1e-4d8d-9239-1b756c1c73d8.png",
+        "https://cdn.zochil.shop/dad9d6df-3c5c-4880-8909-0f11a7d8ee80.png",
+        "https://cdn.zochil.shop/b9a0c0c7-ea75-4739-a162-6dfdfe5f354a.webp",
+        "https://cdn.zochil.shop/556e65ce-7980-4c76-a4ba-c70ddf9d16f8.png"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": true,
+      "createdAt": "2025-07-29T07:37:37.868Z"
+    },
+    {
+      "id": 681315,
+      "slug": "681315-судасны-даралтат-оймс-урт-гуя-хүртэл-урттай",
+      "name": "Судасны даралтат оймс (урт, гуя хүртэл урттай)",
+      "sku": "EM-681315",
+      "brand": "Eruulmend",
+      "price": 65000,
+      "salePrice": null,
+      "stock": 4,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 220593,
+      "categoryName": "Шархны мангас",
+      "categoryIds": [
+        220593
+      ],
+      "shortDescription": "Судасны даралтат оймс (гуя хүртэл урттай)\n(Varicose compression stockings) нь варикоз (судасны бүдүүрэл)-тэй хүмүүст тохиромжтой. Цусны эргэлтийг сайжруулснаар хаван, өвдөлт, хөл өвдөх мэдрэмжийг багасгана. Мөн цусны бүлэн болон шарх үүсэхээс сэргийлнэ.",
+      "images": [
+        "https://cdn.zochil.shop/49939f6a-f945-4303-a2ff-d5621d98cf5e.png",
+        "https://cdn.zochil.shop/2eb1c534-0dc8-428b-8c35-c8453cab28f7.png"
+      ],
+      "options": [
+        {
+          "title": "Хэмжээ",
+          "values": [
+            "M размер",
+            "L размер"
+          ]
+        }
+      ],
+      "featured": false,
+      "bestseller": false,
+      "createdAt": "2025-07-03T05:59:40.578Z"
+    },
+    {
+      "id": 681305,
+      "slug": "681305-судасны-даралтат-оймс-өвдөг-хүртэл-урттай",
+      "name": "Судасны даралтат оймс (өвдөг хүртэл урттай)",
+      "sku": "EM-681305",
+      "brand": "Eruulmend",
+      "price": 45000,
+      "salePrice": null,
+      "stock": 5,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 220593,
+      "categoryName": "Шархны мангас",
+      "categoryIds": [
+        220593
+      ],
+      "shortDescription": "(Varicose compression stockings) нь варикоз (судасны бүдүүрэл)-тэй хүмүүст тохиромжтой. Цусны эргэлтийг сайжруулснаар хаван, өвдөлт, хөл өвдөх мэдрэмжийг багасгана. Мөн цусны бүлэн болон шарх үүсэхээс сэргийлнэ.",
+      "images": [
+        "https://cdn.zochil.shop/0ad0ef54-5e4a-43ba-83d4-dd583b018077.png",
+        "https://cdn.zochil.shop/545ca5ef-6c68-43cf-9c82-6c4c4b8978a0.png"
+      ],
+      "options": [
+        {
+          "title": "Хэмжээ",
+          "values": [
+            "M размер",
+            "L размер"
+          ]
+        }
+      ],
+      "featured": false,
+      "bestseller": false,
+      "createdAt": "2025-07-03T05:55:54.821Z"
+    },
+    {
+      "id": 681283,
+      "slug": "681283-цусны-бүлэн-үүсэхээс-сэргийлэх-оймс-урт-гуя-хүртэл-урттай",
+      "name": "Цусны бүлэн үүсэхээс сэргийлэх оймс (урт, гуя хүртэл урттай)",
+      "sku": "EM-681283",
+      "brand": "Eruulmend",
+      "price": 45000,
+      "salePrice": null,
+      "stock": 10,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 220593,
+      "categoryName": "Шархны мангас",
+      "categoryIds": [
+        220593
+      ],
+      "shortDescription": "(Anti-embolism stockings) оймс нь цусны бүлэн үүсэхээс сэргийлэх, хаван багасгах, цусны эргэлтийг сайжруулахад тусалдаг. Ялангуяа хөдөлгөөний чадвар хязгаарлагдсан хүмүүс болон мэс заслын дараа хэвтэн эмчлүүлж байгаа хүмүүст тохиромжтой. Гуя хүртэл урттай.",
+      "images": [
+        "https://cdn.zochil.shop/d43c448f-13b3-43d4-aa6c-1ef50de82dcc.png",
+        "https://cdn.zochil.shop/e643bfb8-716e-41f7-9943-63faa08c24ec.png"
+      ],
+      "options": [
+        {
+          "title": "Хэмжээ",
+          "values": [
+            "S размер",
+            "М размер",
+            "L размер",
+            "XL размер"
+          ]
+        }
+      ],
+      "featured": false,
+      "bestseller": false,
+      "createdAt": "2025-07-03T05:39:15.776Z"
+    },
+    {
+      "id": 681277,
+      "slug": "681277-цусны-бүлэн-үүсэхээс-сэргийлэх-оймс-өвдөг-хүртэл",
+      "name": "Цусны бүлэн үүсэхээс сэргийлэх оймс (өвдөг хүртэл)",
+      "sku": "EM-681277",
+      "brand": "Eruulmend",
+      "price": 30000,
+      "salePrice": null,
+      "stock": 11,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 220593,
+      "categoryName": "Шархны мангас",
+      "categoryIds": [
+        220593
+      ],
+      "shortDescription": "(Anti-embolism stockings) оймс нь цусны бүлэн үүсэхээс сэргийлэх, хаван багасгах, цусны эргэлтийг сайжруулахад тусалдаг. Ялангуяа хөдөлгөөний чадвар хязгаарлагдсан хүмүүс болон мэс заслын дараа хэвтэн эмчлүүлж байгаа хүмүүст тохиромжтой. Өвдөг хүртэл урттай.",
+      "images": [
+        "https://cdn.zochil.shop/061a237a-3c83-4310-8b84-90e9685f150a.png",
+        "https://cdn.zochil.shop/f6ca49b0-f3f9-42d2-b8e4-89551b536108.png"
+      ],
+      "options": [
+        {
+          "title": "Хэмжээ",
+          "values": [
+            "S размер",
+            "M размер",
+            "L размер",
+            "XL размер"
+          ]
+        }
+      ],
+      "featured": false,
+      "bestseller": false,
+      "createdAt": "2025-07-03T05:32:53.575Z"
+    },
+    {
+      "id": 641130,
+      "slug": "641130-bebird-ухаалаг-чих-дурандагч-цэвэрлэгч-камер",
+      "name": "Bebird ухаалаг чих дурандагч, цэвэрлэгч камер",
+      "sku": "EM-641130",
+      "brand": "Eruulmend",
+      "price": 155000,
+      "salePrice": null,
+      "stock": 15,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 220593,
+      "categoryName": "Шархны мангас",
+      "categoryIds": [
+        220593
+      ],
+      "shortDescription": "10 мегапиксел HD камер бүхий ухаалаг чих цэвэрлэх төхөөрөмж. Чихнээс гадна, хамар, хоолой харах зориулалтын хошуутай. Гар утастай холбогдож ажиллана.",
+      "images": [
+        "https://cdn.zochil.shop/6aea85f3-9b6f-4188-92c4-6383dcebd29f.webp",
+        "https://cdn.zochil.shop/5daa35f5-3086-42cb-8369-9f500da927f6.jpg",
+        "https://cdn.zochil.shop/76db2198-9500-49b9-8da5-9fb14b958d01.webp",
+        "https://cdn.zochil.shop/c72cd1b6-82fc-4d38-8e45-d99cb724cea6.webp",
+        "https://cdn.zochil.shop/9a6ea5d4-3e7a-45fd-ae7f-f30504a420e8.webp"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": false,
+      "createdAt": "2025-04-20T03:08:45.462Z"
+    },
+    {
+      "id": 631553,
+      "slug": "631553-гайхамшигт-биеийн-аялал-ном",
+      "name": "Гайхамшигт биеийн аялал ном",
+      "sku": "9789919040000",
+      "brand": "Eruulmend",
+      "price": 19500,
+      "salePrice": null,
+      "stock": 6,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 277623,
+      "categoryName": "Ном",
+      "categoryIds": [
+        277623
+      ],
+      "shortDescription": "Бяцхан хүүхдүүд маань өөрийнх нь бие дотор ямар гайхалтай үйл явдал болдог, биенхээ эд эрхтэнг хэрхэн яаж ажилладагийг энэхүү номноос сонирхолтой аргаар олж мэдэх боломжтой. Сэдэв болгоныг бататгах сонирхолтой баримт, дасгал ажлуудтай.",
+      "images": [
+        "https://cdn.zochil.shop/1aac0f9a-6c8e-401b-ba78-bafb23696b11.jpg",
+        "https://cdn.zochil.shop/5a62ede7-f18f-493d-ba53-5212f89ece04.jpg",
+        "https://cdn.zochil.shop/6e8b1a5b-a54a-4523-a17b-0b57b0575fe8.jpg",
+        "https://cdn.zochil.shop/c99b8748-b113-412a-a73f-463b7ecc899c.jpg",
+        "https://cdn.zochil.shop/8f671928-74b1-4f42-ba74-f162c0aab7b7.jpg",
+        "https://cdn.zochil.shop/5737f7ff-95be-4aef-9e84-aca910dfd075.jpg"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": false,
+      "createdAt": "2025-03-31T08:40:03.656Z"
+    },
+    {
+      "id": 601578,
+      "slug": "601578-dermozoil-plus-тос",
+      "name": "DERMOZOIL PLUS® тос",
+      "sku": "EM-601578",
+      "brand": "Erbagil",
+      "price": 52000,
+      "salePrice": null,
+      "stock": 6,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 220593,
+      "categoryName": "Шархны мангас",
+      "categoryIds": [
+        220593
+      ],
+      "shortDescription": "Экзем ба атопын дерматит эмчлэх, хүүхдийн живхний харшил, улайлт, арьсны мөөгөнцөр эмчлэх, хүндрэхээс урьдчилан сэргийлэх үйлчилгээтэй озонжуулсан тос. Зөгийн лав агуулсан тул илүү өтгөн бүтэцтэй. Бүх насныхан хэрэглэх боломжтой.",
+      "images": [
+        "https://cdn.zochil.shop/8baf10ba-d2c7-4cc4-96cb-23c93d2b2c49.jpg",
+        "https://cdn.zochil.shop/ad89bd4b-3596-47e0-9877-91cdf5431172.jpg",
+        "https://cdn.zochil.shop/f27150c6-47eb-4127-9d62-309c47c15438.jpg"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": true,
+      "createdAt": "2025-02-14T02:16:40.488Z"
+    },
+    {
+      "id": 601576,
+      "slug": "601576-healfast-scar-tape-сорвины-наалт-4x300cm",
+      "name": "Healfast*Scar Tape-Сорвины Наалт 4x300cm",
+      "sku": "EM-601576",
+      "brand": "Healfast",
+      "price": 120000,
+      "salePrice": null,
+      "stock": 9,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 220593,
+      "categoryName": "Шархны мангас",
+      "categoryIds": [
+        220593
+      ],
+      "shortDescription": "Бүх төрлийн сорвинд тохиромжтой наалт 4см*3 метр урттай хуулайстай наалт. Бүх төрлийн сорвинд тохиромжтой ба ялангуяа мэс засал гэмтлийн дараах сорви, келойд сорви, кесар мэс заслын сорвинд нааж хэрэглэхэд хялбар.",
+      "images": [
+        "https://cdn.zochil.shop/14274c05-bad2-4292-88ca-12c9e0c11331.webp",
+        "https://cdn.zochil.shop/ab94c70c-b69e-4216-8c66-ec437dbadfe5.webp",
+        "https://cdn.zochil.shop/9aecfcda-ab83-48d4-9361-b61565ec2005.webp"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": true,
+      "createdAt": "2025-02-14T01:57:21.825Z"
+    },
+    {
+      "id": 601574,
+      "slug": "601574-healfast-scar-strips-сорвины-наалт-4x15-cm",
+      "name": "Healfast*Scar Strips - Сорвины Наалт 4x15 cm",
+      "sku": "EM-601574",
+      "brand": "Healfast",
+      "price": 75000,
+      "salePrice": 50000,
+      "stock": 9,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 220593,
+      "categoryName": "Шархны мангас",
+      "categoryIds": [
+        220593
+      ],
+      "shortDescription": "100% цэвэр силикон сорвины наалт. Нэг наалтыг 14 хоног хүртэл дахин хэрэглэх боломжтой ба хайрцаг дотроо 4*15 см хэмжээтэй 5 ширхэг наалттай.",
+      "images": [
+        "https://cdn.zochil.shop/7f2dab3d-f86b-4f58-befc-dc6e65c5b054.webp",
+        "https://cdn.zochil.shop/4a2b228f-e749-4388-9884-dfd298098e3f.webp",
+        "https://cdn.zochil.shop/65db824f-b3ea-4852-97de-16da605482dd.webp"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": true,
+      "createdAt": "2025-02-14T01:52:36.145Z"
+    },
+    {
+      "id": 601573,
+      "slug": "601573-healfast-scargel-сорвины-гел",
+      "name": "Healfast Scargel - Сорвины Гел",
+      "sku": "EM-601573",
+      "brand": "Healfast",
+      "price": 49000,
+      "salePrice": null,
+      "stock": 16,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 220593,
+      "categoryName": "Шархны мангас",
+      "categoryIds": [
+        220593
+      ],
+      "shortDescription": "100% цэвэр силикон сорвины гель. Нүүр цээж зэрэг биеийн ил гарсан хэсэгт бага хэмжээний сорвинд хэрэглэхэд тохиромжтой.",
+      "images": [
+        "https://cdn.zochil.shop/e1a7f359-b1d8-43e9-8c91-58b51eda0643.webp",
+        "https://cdn.zochil.shop/2d50b3da-df7c-4c15-83b8-8b509691eca0.webp",
+        "https://cdn.zochil.shop/d5bc9b6c-b53c-499a-8ab4-bfdcf24d0c56.jpg"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": true,
+      "createdAt": "2025-02-14T01:48:59.149Z"
+    },
+    {
+      "id": 601572,
+      "slug": "601572-пробиотик-healfast",
+      "name": "Пробиотик Healfast",
+      "sku": "EM-601572",
+      "brand": "Healfast",
+      "price": 90000,
+      "salePrice": null,
+      "stock": 5,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 220593,
+      "categoryName": "Шархны мангас",
+      "categoryIds": [
+        220593
+      ],
+      "shortDescription": "Пребиотик агуулсан 40 тэрбум CFU пробиотик",
+      "images": [
+        "https://cdn.zochil.shop/bd574d81-1780-49ad-a4ed-499c73b3e110.webp",
+        "https://cdn.zochil.shop/df796910-bec9-4299-995d-898d7a517bd8.webp"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": false,
+      "createdAt": "2025-02-14T01:39:52.672Z"
+    },
+    {
+      "id": 601570,
+      "slug": "601570-max-sleep-healfast-no60",
+      "name": "Max Sleep Healfast No60",
+      "sku": "EM-601570",
+      "brand": "Healfast",
+      "price": 90000,
+      "salePrice": null,
+      "stock": 10,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 220593,
+      "categoryName": "Шархны мангас",
+      "categoryIds": [
+        220593
+      ],
+      "shortDescription": "Нойрны мөчлөгийг зохицуулах, нойрны чанарыг сайжруулах бэлдмэл",
+      "images": [
+        "https://cdn.zochil.shop/755dfd91-fdef-441c-a45c-819d6d5a4af5.webp",
+        "https://cdn.zochil.shop/862cc4dc-88f1-4b7c-9d3a-a4e8cb887b5d.webp",
+        "https://cdn.zochil.shop/06619c10-11e3-4b40-b3a3-21a3a5ab75fd.jpg"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": true,
+      "createdAt": "2025-02-14T01:31:20.641Z"
+    },
+    {
+      "id": 601569,
+      "slug": "601569-flex-joint-healfast-no60",
+      "name": "Flex Joint Healfast No60",
+      "sku": "EM-601569",
+      "brand": "Healfast",
+      "price": 99000,
+      "salePrice": null,
+      "stock": 12,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 220593,
+      "categoryName": "Шархны мангас",
+      "categoryIds": [
+        220593
+      ],
+      "shortDescription": "Үе мөч, мөгөөрсийн нөхөнтөлжилтийг дэмжих бүтээгдэхүүн. Турмерик, хондройтин, бромелайн агуулсанүрэсвлийн эсрэг үйлчилгээтэй Flex үе мөчнийнэмэлт тэжээл",
+      "images": [
+        "https://cdn.zochil.shop/5b903645-f5bc-4068-97bc-0214bf57ebe2.webp",
+        "https://cdn.zochil.shop/827112a8-434d-458d-9f45-78ab0c95e822.webp",
+        "https://cdn.zochil.shop/a7baa995-84b9-47cb-9c8d-6e33f12b99d1.jpg"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": true,
+      "createdAt": "2025-02-14T01:23:48.976Z"
+    },
+    {
+      "id": 600986,
+      "slug": "600986-healfast-эдгэрэлт-дэмжигч",
+      "name": "Healfast эдгэрэлт дэмжигч",
+      "sku": "EM-600986",
+      "brand": "Healfast",
+      "price": 168000,
+      "salePrice": null,
+      "stock": 21,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 220593,
+      "categoryName": "Шархны мангас",
+      "categoryIds": [
+        220593
+      ],
+      "shortDescription": "Мэс засал болон гэмтлийн дараах эдгэрэлт дэмжих бүтээгдэхүүн",
+      "images": [
+        "https://cdn.zochil.shop/aba7993e-9cd1-4a54-ab54-0413ea7b737c.png",
+        "https://cdn.zochil.shop/6942d25c-b584-4ca5-948d-fb9888425647.webp"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": true,
+      "createdAt": "2025-02-13T02:27:09.419Z"
+    },
+    {
+      "id": 590021,
+      "slug": "590021-molien-baby-lotion-300-ml",
+      "name": "Molien baby lotion 300 ml",
+      "sku": "EM-590021",
+      "brand": "Molien",
+      "price": 106000,
+      "salePrice": null,
+      "stock": 2,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 220702,
+      "categoryName": "Арьс арчилгаа",
+      "categoryIds": [
+        220702
+      ],
+      "shortDescription": "Хүүхдийн гүн чийгшүүлэгч лосьон 300 мл савлагаатай",
+      "images": [
+        "https://cdn.zochil.shop/fe7e53e9-fcde-4cee-98c2-f834c0a0a0a3.jpg",
+        "https://cdn.zochil.shop/6084d697-f361-4254-893e-ba63477dc085.webp",
+        "https://cdn.zochil.shop/c32e724c-4335-49a4-a0a4-562fefa66361.webp"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": false,
+      "createdAt": "2025-01-21T08:22:17.237Z"
+    },
+    {
+      "id": 590019,
+      "slug": "590019-molien-cream-75-ml",
+      "name": "Molien cream*75 ml",
+      "sku": "EM-590019",
+      "brand": "Molien",
+      "price": 42000,
+      "salePrice": null,
+      "stock": 1,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 220702,
+      "categoryName": "Арьс арчилгаа",
+      "categoryIds": [
+        220702
+      ],
+      "shortDescription": "Хуурай, маш хуурай арьсны өтгөн бүтэцтэй гүн чийгшүүлэгч тос 75 мл савлагаатай",
+      "images": [
+        "https://cdn.zochil.shop/26438c96-87f7-4c28-a476-21b83cd9c771.jpg",
+        "https://cdn.zochil.shop/838f124e-635e-41b0-a67d-f38e48e58e00.webp",
+        "https://cdn.zochil.shop/183d8d9c-7fa7-4bf5-be98-b2d561a71894.webp"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": false,
+      "createdAt": "2025-01-21T08:19:00.586Z"
+    },
+    {
+      "id": 590016,
+      "slug": "590016-molien-cream-300ml",
+      "name": "Molien cream*300ml",
+      "sku": "EM-590016",
+      "brand": "Molien",
+      "price": 92000,
+      "salePrice": null,
+      "stock": 2,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 220702,
+      "categoryName": "Арьс арчилгаа",
+      "categoryIds": [
+        220702
+      ],
+      "shortDescription": "Хуурай, маш хуурай арьсны өтгөн бүтэцтэй гүн чийгшүүлэгч тос 300 мл савлагаатай",
+      "images": [
+        "https://cdn.zochil.shop/305f4aa3-bbcc-4183-93d3-dfc6a3abb141.jpg",
+        "https://cdn.zochil.shop/fb7c3da6-5047-418f-a9c0-7e6e9be4dd8f.webp"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": false,
+      "createdAt": "2025-01-21T08:16:46.550Z"
+    },
+    {
+      "id": 590013,
+      "slug": "590013-molien-lotion-100ml",
+      "name": "Molien lotion*100ml",
+      "sku": "EM-590013",
+      "brand": "Molien",
+      "price": 54000,
+      "salePrice": null,
+      "stock": 2,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 220702,
+      "categoryName": "Арьс арчилгаа",
+      "categoryIds": [
+        220702
+      ],
+      "shortDescription": "Хуурай арьсны гүн чийгшүүлэгч лосьон 100 мл савлагаатай",
+      "images": [
+        "https://cdn.zochil.shop/3d7d1c23-6e84-4a16-812d-4fd517c305ce.jpg",
+        "https://cdn.zochil.shop/f0c61fda-369e-45b6-858b-20fb6bc437aa.webp"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": false,
+      "createdAt": "2025-01-21T08:11:51.536Z"
+    },
+    {
+      "id": 590007,
+      "slug": "590007-molien-lotion-400ml",
+      "name": "Molien lotion * 400ml",
+      "sku": "EM-590007",
+      "brand": "Molien",
+      "price": 126000,
+      "salePrice": null,
+      "stock": 2,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 220702,
+      "categoryName": "Арьс арчилгаа",
+      "categoryIds": [
+        220702
+      ],
+      "shortDescription": "Хуурай арьсны гүн чийгшүүлэгч лосьон 400 мл савлагаатай",
+      "images": [
+        "https://cdn.zochil.shop/ac1891dc-90f3-410d-b2f4-73be69efa432.jpg",
+        "https://cdn.zochil.shop/1263bf59-20c5-4db9-859d-79ee3685ece1.webp"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": false,
+      "createdAt": "2025-01-21T08:05:45.054Z"
+    },
+    {
+      "id": 589430,
+      "slug": "589430-хүүхдийн-цэх-суулгагч-ягаан",
+      "name": "Хүүхдийн цэх суулгагч-ЯГААН",
+      "sku": "EM-589430",
+      "brand": "Curble chair",
+      "price": 169000,
+      "salePrice": 90000,
+      "stock": 4,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 222197,
+      "categoryName": "Цэх суулгагч",
+      "categoryIds": [
+        222197
+      ],
+      "shortDescription": "Хүүхдийн нурууг хамгаалж цух суулгагч",
+      "images": [
+        "https://cdn.zochil.shop/8e701a13-ba7e-4d01-afb4-92aa539b0492.jpg",
+        "https://cdn.zochil.shop/20247aff-82a2-4ea7-a379-9ae9cd7d38d8.png",
+        "https://cdn.zochil.shop/7919b058-6aa8-478a-9254-b3a2b3b3efbe.png",
+        "https://cdn.zochil.shop/aad0d95c-01b6-4528-bf86-162f7aae882b.webp",
+        "https://cdn.zochil.shop/72350056-e449-46bb-a706-d8a76d4cf8b8.webp"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": false,
+      "createdAt": "2025-01-20T07:30:08.958Z"
+    },
+    {
+      "id": 589426,
+      "slug": "589426-хүүхдийн-цэх-суулгагч-номин-ногоон",
+      "name": "Хүүхдийн цэх суулгагч-НОМИН НОГООН",
+      "sku": "EM-589426",
+      "brand": "Curble chair",
+      "price": 169000,
+      "salePrice": 90000,
+      "stock": 5,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 222197,
+      "categoryName": "Цэх суулгагч",
+      "categoryIds": [
+        222197
+      ],
+      "shortDescription": "Хүүхдийн нурууг хамгаалж цэх суулгагч",
+      "images": [
+        "https://cdn.zochil.shop/8bd2eb72-694b-418d-b0f8-4a5ad84e3aba.jpg",
+        "https://cdn.zochil.shop/9182a890-266a-4733-8e1d-e1da9a39db75.png",
+        "https://cdn.zochil.shop/17843593-be08-45be-a40e-ca49eae8ba0f.png",
+        "https://cdn.zochil.shop/df210bf3-e6c8-4786-acbb-a202bcb789ae.webp",
+        "https://cdn.zochil.shop/6dfd280c-56ce-4483-a7ca-3d3a93c9e368.webp"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": false,
+      "createdAt": "2025-01-20T07:26:43.682Z"
+    },
+    {
+      "id": 589423,
+      "slug": "589423-хүүхдийн-цэх-суулгагч-хар",
+      "name": "Хүүхдийн цэх суулгагч-ХАР",
+      "sku": "EM-589423",
+      "brand": "Curble chair",
+      "price": 169000,
+      "salePrice": 90000,
+      "stock": 4,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 222197,
+      "categoryName": "Цэх суулгагч",
+      "categoryIds": [
+        222197
+      ],
+      "shortDescription": "Хүүхдийн нурууг хамгаалж цэх суулгагч",
+      "images": [
+        "https://cdn.zochil.shop/7fc562a3-355d-435d-b223-46419402fb8f.jpg",
+        "https://cdn.zochil.shop/760cda13-5706-49e9-b106-bd8112f831aa.png",
+        "https://cdn.zochil.shop/f8195c3e-2025-404e-ab83-b66650677585.png",
+        "https://cdn.zochil.shop/37c6ca22-e1f3-45a5-86f7-00f83141b53d.webp",
+        "https://cdn.zochil.shop/697b2237-f1a2-44c5-8632-83ec20cfa7ad.webp"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": false,
+      "createdAt": "2025-01-20T07:22:08.237Z"
+    },
+    {
+      "id": 585157,
+      "slug": "585157-япон-сойз-фүжи-хүүхэд",
+      "name": "Япон сойз Фүжи /хүүхэд/",
+      "sku": "EM-585157",
+      "brand": "Fuji Mizuha",
+      "price": 12000,
+      "salePrice": null,
+      "stock": 18,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 220595,
+      "categoryName": "Амны хөндийн арчилгаа",
+      "categoryIds": [
+        220707,
+        220595
+      ],
+      "shortDescription": "Үсэндээ Фүжи уулын галт уулын чулуулаг агуулсан, шүдний өнгөрийг бүрэн цэвэрлэдэг, хөөрхөн дүрстэй хүүхдийн сойз",
+      "images": [
+        "https://cdn.zochil.shop/e6815147-cc9f-4369-b7e8-615721c532c4.jpg"
+      ],
+      "options": [
+        {
+          "title": "Дүрс",
+          "values": [
+            "Дельфин",
+            "Пингвин",
+            "Загас",
+            "Халим"
+          ]
+        }
+      ],
+      "featured": false,
+      "bestseller": false,
+      "createdAt": "2025-01-08T08:11:54.884Z"
+    },
+    {
+      "id": 585152,
+      "slug": "585152-япон-сойз-фүжи-том-хүн",
+      "name": "Япон сойз Фүжи /том хүн/",
+      "sku": "494050781173",
+      "brand": "Fuji Mizuha",
+      "price": 12000,
+      "salePrice": null,
+      "stock": 18,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 220595,
+      "categoryName": "Амны хөндийн арчилгаа",
+      "categoryIds": [
+        220596,
+        220595
+      ],
+      "shortDescription": "Үсэндээ Фүжи уулын галт уулын чулуулаг агуулсан, шүдний өнгөрийг бүрэн цэвэрлэдэг сойз",
+      "images": [
+        "https://cdn.zochil.shop/59c149c8-b4d0-4501-ae69-8998036f22d5.png",
+        "https://cdn.zochil.shop/7fadd2c6-d304-4d38-a61e-898bf8f9763c.png",
+        "https://cdn.zochil.shop/f26db485-23d0-4bdc-9554-67465ed4b62e.png"
+      ],
+      "options": [
+        {
+          "title": "Өнгө",
+          "values": [
+            "Хар",
+            "Тунгалаг",
+            "Шар",
+            "Ногоон",
+            "Улаан",
+            "Цэнхэр"
+          ]
+        }
+      ],
+      "featured": false,
+      "bestseller": true,
+      "createdAt": "2025-01-08T08:03:54.262Z"
+    },
+    {
+      "id": 585115,
+      "slug": "585115-dermozoil-харшил-экземд-зориулсан-тос",
+      "name": "DERMOZOIL® Харшил, экземд зориулсан тос",
+      "sku": "8050538123834",
+      "brand": "Erbagil",
+      "price": 52000,
+      "salePrice": null,
+      "stock": 4,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 220593,
+      "categoryName": "Шархны мангас",
+      "categoryIds": [
+        220593,
+        220702
+      ],
+      "shortDescription": "Экзем ба атопын дерматит, арьсны харшил, улайлтыг эмчлэх, хүндрэхээс урьдчилан сэргийлэх үйлчилгээтэй озонжуулсан тос. Бүх насныхан хэрэглэх боломжтой.",
+      "images": [
+        "https://cdn.zochil.shop/7b2a71cd-70ba-444b-8b6d-5a974fef5156.jpg",
+        "https://cdn.zochil.shop/b42f32c8-283e-4776-80e7-c1c9a974cd52.jpg",
+        "https://cdn.zochil.shop/37286072-845e-4493-a1bc-017ca34ec964.jpg"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": true,
+      "createdAt": "2025-01-08T06:56:31.077Z"
+    },
+    {
+      "id": 585114,
+      "slug": "585114-acnozoil-батганы-эсрэг-үйлчилгээтэй-эмчилгээний-озонжуулсан-",
+      "name": "ACNOZOIL® Батганы эсрэг үйлчилгээтэй эмчилгээний озонжуулсан тос",
+      "sku": "8050538123827",
+      "brand": "Erbagil",
+      "price": 52000,
+      "salePrice": null,
+      "stock": 13,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 220593,
+      "categoryName": "Шархны мангас",
+      "categoryIds": [
+        220593,
+        220702
+      ],
+      "shortDescription": "Батганы эсрэг хамгийн шинэлэг шийдэл",
+      "images": [
+        "https://cdn.zochil.shop/5b779366-bba7-41b5-9096-323e06e2ef87.jpg",
+        "https://cdn.zochil.shop/a4cad50f-1731-4173-902c-db71f4bd5fe4.jpg",
+        "https://cdn.zochil.shop/0c65c5bc-2130-4f1c-a496-706a5e14aa44.jpg"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": true,
+      "createdAt": "2025-01-08T06:54:06.971Z"
+    },
+    {
+      "id": 585113,
+      "slug": "585113-psozoil-хайрст-үлд-псориаз-ын-эмчилгээний-озонжуулсан-тос",
+      "name": "PSOZOIL®Хайрст үлд (псориаз)-ын эмчилгээний озонжуулсан тос",
+      "sku": "8050538123858",
+      "brand": "Erbagil",
+      "price": 52000,
+      "salePrice": null,
+      "stock": 13,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 220593,
+      "categoryName": "Шархны мангас",
+      "categoryIds": [
+        220593,
+        220702
+      ],
+      "shortDescription": "Хайрст үлд (псориаз)-ын эмчилгээ, хүндрэхээс урьдчилан сэргийлэх үйлчилгээтэй озонжуулсан тос",
+      "images": [
+        "https://cdn.zochil.shop/fe709617-59ef-4a4e-a9b8-8820b2fa9d5d.jpg",
+        "https://cdn.zochil.shop/a41c243b-6c4b-4f96-b20a-0430c1e5ce8c.jpg",
+        "https://cdn.zochil.shop/8484127a-c389-4ce6-b6d1-139a66d9a75e.jpg"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": true,
+      "createdAt": "2025-01-08T06:50:52.626Z"
+    },
+    {
+      "id": 585112,
+      "slug": "585112-banival-cream-эрэгтэй-эмэгтэй-эмзэг-эрхтний-арьсыг-хамгаалах",
+      "name": "BANIVAL CREAM® Эрэгтэй, эмэгтэй эмзэг эрхтний арьсыг хамгаалах озонжуулсан тос",
+      "sku": "8050538123865",
+      "brand": "Erbagil",
+      "price": 52000,
+      "salePrice": null,
+      "stock": 1,
+      "hasInventory": true,
+      "inStock": true,
+      "categoryId": 220593,
+      "categoryName": "Шархны мангас",
+      "categoryIds": [
+        220593,
+        220702
+      ],
+      "shortDescription": "Гадна бэлэг эрхтний арьсыг хамгаалах болон тайвшруулах үйлчилгээтэй озонжуулсан тос",
+      "images": [
+        "https://cdn.zochil.shop/320bf274-ac63-483e-98c5-7f614e71c506.jpg",
+        "https://cdn.zochil.shop/27f4a8e6-2008-466f-8b86-d3d3628b9505.jpg"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": true,
+      "createdAt": "2025-01-08T06:48:35.166Z"
+    },
+    {
+      "id": 585148,
+      "slug": "585148-perspirex-lotion-гар-хөлийн-хөлс-дарагч",
+      "name": "Perspirex Lotion Гар хөлийн хөлс дарагч",
+      "sku": "EM-585148",
+      "brand": "Perspirex",
+      "price": 49000,
+      "salePrice": null,
+      "stock": 0,
+      "hasInventory": true,
+      "inStock": false,
+      "categoryId": 220591,
+      "categoryName": "Хөлсний мангас",
+      "categoryIds": [
+        220591
+      ],
+      "shortDescription": "Гарын алга, хөлийн ул үргэлж хөлөрч чийгтэй байдаг хүмүүст зориусан хөлс болон эвгүй үнэр арилгах бүтээгдэхүүн",
+      "images": [
+        "https://cdn.zochil.shop/3b1942e0-a4eb-4b4d-9665-0e4c65a0e045.jpg",
+        "https://cdn.zochil.shop/1a4b21ef-0970-472f-8d5e-df6f0abf165e.jpg"
+      ],
+      "options": [],
+      "featured": true,
+      "bestseller": true,
+      "createdAt": "2025-01-08T07:57:30.666Z"
+    },
+    {
+      "id": 748675,
+      "slug": "748675-сахар-тогтмол-хэмжигч-sibionics-continuous-glucose-monitor",
+      "name": "Сахар тогтмол хэмжигч SIBIONICS (Continuous Glucose Monitor)",
+      "sku": "EM-748675",
+      "brand": "Eruulmend",
+      "price": 190000,
+      "salePrice": 125000,
+      "stock": 0,
+      "hasInventory": true,
+      "inStock": false,
+      "categoryId": 285507,
+      "categoryName": "Цусан дахь глюкоз хэмжигч цогц шийдэл",
+      "categoryIds": [
+        285507
+      ],
+      "shortDescription": "Sibionics GS1 сахар тогтмол хэмжчигчийн тусламжтайгаар та хаана ч, хэзээ ч өөрийн цусан дахь сахарын хэмжээг бүрэн хянах боломжтой. GS1 төхөөрөмж нь таны глюкозын түвшинг 5 минут тутамд автоматаар, өдөрт нийт 288 удаа ухаалаг утсанд тань илгээж, танд сэтгэл амар байх боломжийг олгоно.",
+      "images": [
+        "https://cdn.zochil.shop/42fdcf30-e50c-4a4b-8592-812f897bdf16.jpg",
+        "https://cdn.zochil.shop/d431c527-bb9c-482e-8997-41cb0bfb1739.jpg",
+        "https://cdn.zochil.shop/f04cd5d9-a362-46de-afc6-07e327b8ad2f.jpg",
+        "https://cdn.zochil.shop/da768f92-9e32-48d5-aa7f-45c32e90c5dc.jpg",
+        "https://cdn.zochil.shop/f8b6ae5f-2759-4a1f-980f-f327e9a03328.webp",
+        "https://cdn.zochil.shop/05967547-cad8-4b9e-ae56-21b144c66647.png"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": true,
+      "createdAt": "2025-11-19T03:58:39.532Z"
+    },
+    {
+      "id": 585165,
+      "slug": "585165-амтлагч-mixed-4-peppers",
+      "name": "Амтлагч Mixed 4 Peppers",
+      "sku": "8413700119460",
+      "brand": "Carmencita",
+      "price": 45000,
+      "salePrice": null,
+      "stock": 0,
+      "hasInventory": true,
+      "inStock": false,
+      "categoryId": 220819,
+      "categoryName": "Хоол амтлагч",
+      "categoryIds": [
+        220705,
+        220819
+      ],
+      "shortDescription": "Шинэхэн нунтагласан перецний гайхалтай үнэр, амтыг мэдрээрэй...",
+      "images": [
+        "https://cdn.zochil.shop/3c107172-06cc-40ea-aca1-98d706a79477.jpg",
+        "https://cdn.zochil.shop/92e110bd-c8d5-4d9b-bf7a-aaff23207988.jpg"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": false,
+      "createdAt": "2025-01-08T08:34:52.068Z"
+    },
+    {
+      "id": 585162,
+      "slug": "585162-амтлагч-mediterranean-mix",
+      "name": "Амтлагч Mediterranean Mix",
+      "sku": "8413700648281",
+      "brand": "Carmencita",
+      "price": 45000,
+      "salePrice": null,
+      "stock": 0,
+      "hasInventory": true,
+      "inStock": false,
+      "categoryId": 220819,
+      "categoryName": "Хоол амтлагч",
+      "categoryIds": [
+        220706,
+        220819
+      ],
+      "shortDescription": "Газар дундын тэнгисийн хоолны өвөрмөц амтыг мэдрүүлнэ...",
+      "images": [
+        "https://cdn.zochil.shop/d8b1da36-e0d6-488b-8b2e-cc542a02ca16.jpg",
+        "https://cdn.zochil.shop/12481607-7f6e-41d7-a3b4-1e367a0d6198.jpg"
+      ],
+      "options": [],
+      "featured": false,
+      "bestseller": false,
+      "createdAt": "2025-01-08T08:32:12.015Z"
+    }
+  ]
+}
